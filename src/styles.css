@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0e1c24;
+  --color-surface: rgb(22 48 58 / 0.92);
+  --color-fg: #f3ead7;
+  --color-muted: #b3a48c;
+  --color-primary: #c4923a;
+  --color-primary-fg: #1a1206;
+  --color-border: #2c4a56;
+  --font-sans: "Trebuchet MS", "Trebuchet", "Segoe UI", sans-serif;
+  --font-display: "Trebuchet MS", "Trebuchet", "Segoe UI", sans-serif;
+  --radius-lg: 0.9rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html {
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    background-color: var(--color-bg);
+    background-image:
+      linear-gradient(to bottom, rgb(8 20 28 / 0.22), rgb(8 20 28 / 0.38)),
+      url("/title-sea.png");
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: cover;
+    background-attachment: fixed;
+  }
+
+  @media (max-width: 640px) {
+    body {
+      background-attachment: scroll;
+    }
+  }
+
+  .font-display {
+    font-weight: 700;
+    letter-spacing: -0.015em;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
+}
