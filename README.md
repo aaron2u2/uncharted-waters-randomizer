@@ -4,7 +4,9 @@ A browser tool that builds an IPS patch for the US Super Nintendo release of *Un
 
 Set a seed and the flags you want, then download the `.ips` file and apply it with an IPS patcher (Floating IPS, Flips, or similar). Match the header option in the app to whether your ROM has a 512-byte copier header.
 
-## Run it
+The running randomizer is at [https://aaron2u2.github.io/uncharted-waters-randomizer/](https://aaron2u2.github.io/uncharted-waters-randomizer/). That page is updated whenever `main` changes.
+
+## Run it locally
 
 ```bash
 npm install

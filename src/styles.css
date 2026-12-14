@@ -32,7 +32,7 @@
     background-color: var(--color-bg);
     background-image:
       linear-gradient(to bottom, rgb(8 20 28 / 0.22), rgb(8 20 28 / 0.38)),
-      url("/title-sea.png");
+      url("../public/title-sea.png");
     background-repeat: no-repeat;
     background-position: center top;
     background-size: cover;
