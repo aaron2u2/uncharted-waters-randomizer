@@ -580,8 +580,22 @@ function Home() {
             Uncharted Waters Randomizer
           </h1>
           <p className="w-full text-lg text-muted">
-            This program will create for you an .ips patch to be applied to a legal Uncharted Waters
-            SNES rom.
+            This program will create an .ips patch that can be applied to a legally obtained Uncharted
+            Waters SNES rom. For more detailed information, please check out the{" "}
+            <a
+              href="https://tinyurl.com/UWRInfo"
+              className="text-primary underline underline-offset-2 hover:text-fg"
+            >
+              Information Document
+            </a>{" "}
+            or see the{" "}
+            <a
+              href="https://github.com/aaron2u2/uncharted-waters-randomizer"
+              className="text-primary underline underline-offset-2 hover:text-fg"
+            >
+              Github source
+            </a>
+            .
           </p>
         </div>
       </header>

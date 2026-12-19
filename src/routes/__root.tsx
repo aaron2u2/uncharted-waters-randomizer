@@ -14,7 +14,7 @@ export const Route = createRootRoute({
       { title: APP_NAME },
       {
         name: "description",
-        content: "This program will create for you an .ips patch to be applied to a legal Uncharted Waters SNES rom.",
+        content: "This program will create an .ips patch that can be applied to a legally obtained Uncharted Waters SNES rom. For more detailed information, please check out the Information Document or see the Github source.",
       },
       { name: "theme-color", content: "#0e1c24" },
     ],
